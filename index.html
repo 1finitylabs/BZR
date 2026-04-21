@@ -8,10 +8,10 @@
     *{box-sizing:border-box;margin:0;padding:0;}
     body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0a0a0f;color:#e8e8f0;}
     .site{max-width:100%;}
-    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:#111118;border-bottom:1px solid #1e1e2e;position:sticky;top:0;z-index:200;flex-wrap:wrap;gap:8px;}
-    .logo{font-size:17px;font-weight:700;color:#e8e8f0;letter-spacing:0.01em;}
-    .logo .zone{color:#ff6a00;}
-    .nav-links{display:flex;gap:6px;flex-wrap:wrap;align-items:center;}
+    .nav{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 20px 14px;background:#111118;border-bottom:1px solid #1e1e2e;position:sticky;top:0;z-index:200;gap:12px;}
+    .logo{display:flex;justify-content:center;align-items:center;}
+    .logo img{height:90px;width:auto;display:block;}
+    .nav-links{display:flex;gap:6px;flex-wrap:wrap;align-items:center;justify-content:center;}
     .nl{font-size:12px;color:#ccc;cursor:pointer;padding:5px 9px;border-radius:6px;border:1px solid #2a2a3a;background:#1a1a28;font-family:inherit;transition:color .15s,background .15s,border-color .15s;}
     .nl:hover{color:#00cfff;border-color:#00cfff;background:rgba(0,207,255,.07);}
     .nl.cta{background:#ff6a00;color:#fff;font-weight:700;border:1px solid #ff6a00;}
@@ -67,6 +67,17 @@
     .avail-cities{display:flex;flex-direction:column;gap:6px;margin-top:12px;}
     .avail-city{display:flex;align-items:center;gap:10px;background:#0d0d14;border:1px solid rgba(0,207,255,.25);border-radius:8px;padding:10px 14px;font-size:13px;color:#00cfff;font-weight:700;}
     .avail-city-dot{width:8px;height:8px;border-radius:50%;background:#00cfff;flex-shrink:0;}
+    .about-section{background:#0d0d14;border-top:1px solid #1e1e2e;padding:60px 20px;}
+    .about-inner{max-width:700px;margin:0 auto;display:flex;gap:32px;align-items:flex-start;}
+    .about-avatar{width:90px;height:90px;border-radius:50%;background:#0d0d14;border:2px solid #ff6a00;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;color:#ff6a00;flex-shrink:0;box-shadow:0 0 24px rgba(255,106,0,.2);}
+    .about-eyebrow{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ff6a00;margin-bottom:6px;}
+    .about-title{font-size:22px;font-weight:800;color:#e8e8f0;margin:0 0 14px;}
+    .about-content{flex:1;}
+    .about-text{font-size:14px;color:#888;line-height:1.75;margin:0 0 12px;}
+    .about-text strong{color:#e8e8f0;}
+    .about-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+    .about-badge{background:#111118;border:1px solid #2a2a3a;border-radius:20px;padding:5px 14px;font-size:12px;color:#aaa;font-weight:600;}
+    @media(max-width:540px){.about-inner{flex-direction:column;align-items:center;text-align:center;}.about-badges{justify-content:center;}}
     footer{background:#111118;border-top:1px solid #1e1e2e;padding:28px 20px;text-align:center;font-size:11px;color:#444;line-height:1.9;}
     footer span{color:#ff6a00;}
     .loc-page{display:none;}
@@ -101,7 +112,9 @@
 <body>
 <div class="site">
   <nav class="nav">
-    <div class="logo">Battle <span class="zone">Zone</span> Rentals</div>
+    <div class="logo">
+      <img src="BZRWEB.webp" alt="Battle Zone Rentals" />
+    </div>
     <div class="nav-links">
       <button class="nl" onclick="goHome('hero')">Home</button>
       <button class="nl" onclick="goHome('how')">How it works</button>
@@ -236,6 +249,24 @@
           <span class="badge bb">Nationwide expansion</span>
         </div>
         <button class="btn-p" onclick="openLoc('franchise')">Apply now &mdash; it's free</button>
+      </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="about-section">
+      <div class="about-inner">
+        <div class="about-avatar">MH</div>
+        <div class="about-content">
+          <div class="about-eyebrow">About Us</div>
+          <h2 class="about-title">Meet the Founder</h2>
+          <p class="about-text">Hi! I'm <strong>Martin Hoyos</strong> and I'm 11 years old. I started Battle Zone Rentals because I love foam blasters and realized that families want to throw awesome battle parties, but buying all the gear is too expensive. So I created a rental system that makes it easy and affordable for everyone.</p>
+          <p class="about-text">My dad teaches me how to manage money, treat customers, and think like an entrepreneur. Battle Zone started right here in Florida, and now we're taking it nationwide. If I can run a business at 11, so can you!</p>
+          <div class="about-badges">
+            <span class="about-badge">🎯 Founded age 11</span>
+            <span class="about-badge">🌴 Born in Florida</span>
+            <span class="about-badge">🚀 Going Nationwide</span>
+          </div>
+        </div>
       </div>
     </section>
 
